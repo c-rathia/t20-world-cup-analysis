@@ -2,7 +2,7 @@
 
 Pick the best 11 players from the T20 World Cup 2022, backed by real stats.
 
-🔗 Live demo: https://YOUR-SITE-NAME.netlify.app
+🔗 Live demo: https://sportan-t20-best-xi.netlify.app/
 
 "We don't know our opponents' strengths and weaknesses. Give me the best 11 from this planet."
 
